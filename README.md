@@ -46,4 +46,4 @@ This project helped me improve my understanding of object-oriented programming a
 
 ## Contact
 
-LinkedIn coming soon.
+www.linkedin.com/in/saantiiagotorress
