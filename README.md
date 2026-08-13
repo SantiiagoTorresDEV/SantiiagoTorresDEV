@@ -40,9 +40,8 @@ This project helped me improve my understanding of object-oriented programming a
 ## Goals
 
 - Improve my Java and python skills
-- Learn Git and GitHub
 - Build more projects
-- Start learning cybersecurity in depth
+- lear about cybersecurity
 
 ## Contact
 
