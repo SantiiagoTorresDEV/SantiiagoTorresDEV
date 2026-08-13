@@ -16,7 +16,7 @@ I learn by building. Every project here reflects a concept I wanted to understan
 - Python 
 - UML 
 - Git & GitHub 
-- VS Code` `NetBeans
+- VS Code
 
 ## Featured Project
 
