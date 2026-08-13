@@ -9,7 +9,7 @@ I'm a Systems Engineering student at Politécnico Grancolombiano, focused on bui
 
 I learn by building. Every project here reflects a concept I wanted to understand deeply, not just study in theory.
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 - Java
 - Java Swing
