@@ -1,48 +1,42 @@
-# Hi, I'm David Torres
+# Hi, I'm Santiago T.
 
-I'm a Systems Engineering student at Politécnico Grancolombiano.
+**Systems Engineering Student · Java Developer · Building toward Cybersecurity**
+Bogotá, Colombia
 
-Right now I'm focused on improving my Java skills while learning more about software development and cybersecurity. I like building projects because they help me understand how things work and push me to keep learning.
+## About
 
-## Currently learning
+I'm a Systems Engineering student at Politécnico Grancolombiano, focused on building a solid foundation in software development while working toward a specialization in cybersecurity — networking, Linux, and offensive security fundamentals.
 
-- Java
-- Python
-- Software Design
-- Cybersecurity Fundamentals
+I learn by building. Every project here reflects a concept I wanted to understand deeply, not just study in theory.
 
-## Technologies
+## 🛠️ Tech Stack
 
 - Java
-- Python
 - Java Swing
-- UML
-- Visual Studio Code
-- NetBeans
+- Python 
+- UML 
+- Git & GitHub 
+- VS Code` `NetBeans
 
-## Featured project
+## Featured Project
 
-### InkUrban
+### [InkUrban](https://github.com/SantiiagoTorresDEV/InkUrban)
+A Java desktop application simulating a graffiti products store — built to apply object-oriented programming principles through role management, shopping cart logic, and invoicing.
+→ *Full details, architecture, and roadmap in the repo.*
 
-InkUrban is a desktop application developed in Java for a graffiti products store.
+## Currently Learning
 
-It includes:
-
-- User authentication
-- Administrator and customer roles
-- Product management
-- Shopping cart
-- Sales
-- Invoice generation
-
-This project helped me improve my understanding of object-oriented programming and software design while working on a complete desktop application.
+- Python
+- Cybersecurity fundamentals — networking, Linux, security tooling
+- Software design & database integration
 
 ## Goals
 
-- Improve my Java and python skills
-- Build more projects
-- lear about cybersecurity
+- Deepen my Java and Python foundations
+- Build a strong, practical base in cybersecurity
+- Keep shipping projects that solve real problems
+- Grow toward a career in tech/security, ideally within a large company or the financial sector
 
 ## Contact
 
-www.linkedin.com/in/saantiiagotorress
+[LinkedIn](https://www.linkedin.com/in/saantiiagotorress)
